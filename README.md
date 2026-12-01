@@ -14,11 +14,11 @@ x install LlamaFactory
 
 ## Code insight
 
-Total: **104,798** lines of code across **473** files in the top 5 languages.
+Total: **105,022** lines of code across **473** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Python | 52,517 | 5,292 | 9,955 | 333 |
+| Python | 52,741 | 5,295 | 9,981 | 333 |
 | Json | 47,612 | 0 | 0 | 22 |
 | Yaml | 2,657 | 690 | 431 | 108 |
 | Svg | 1,416 | 2 | 2 | 6 |
@@ -33,26 +33,26 @@ Total: **104,798** lines of code across **473** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.5` (2026-05-30)
-- **Last commit**: 2026-11-28
+- **Last commit**: 2026-12-01
 
 ## Popularity
 
-- **Stars**: 76,323 · **Forks**: 9,425 · **Open issues**: 8,064 · **Contributors**: 309
+- **Stars**: 76,346 · **Forks**: 9,427 · **Open issues**: 8,064 · **Contributors**: 309
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 1072 · **Open PRs**: 253 · **Closed issues**: 7040 · **Open issues**: 1024 · **Commits**: 3142
+- **Releases**: 36 · **Merged PRs**: 1073 · **Open PRs**: 257 · **Closed issues**: 7040 · **Open issues**: 1024 · **Commits**: 3143
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 0 | 23 | 72 | 3 | 14 | 0 |
-| last60d | 2026-10-01 | 0 | 31 | 105 | 4 | 24 | 0 |
-| 90d | 2026-09-01 | 0 | 40 | 133 | 6 | 30 | 0 |
-| last180d | 2026-06-03 | 0 | 100 | 201 | 20 | 67 | 0 |
-| 360d | 2025-12-05 | 2 | 288 | 250 | 145 | 238 | 0 |
-| last720d | 2024-12-10 | 4 | 796 | 253 | 1762 | 849 | 854 |
+| 30d | 2026-11-01 | 0 | 23 | 71 | 3 | 14 | 27 |
+| last60d | 2026-10-02 | 0 | 30 | 107 | 4 | 24 | 36 |
+| 90d | 2026-09-02 | 0 | 40 | 135 | 6 | 30 | 44 |
+| last180d | 2026-06-04 | 0 | 100 | 205 | 20 | 67 | 102 |
+| 360d | 2025-12-06 | 2 | 289 | 254 | 144 | 238 | 282 |
+| last720d | 2024-12-11 | 4 | 797 | 257 | 1758 | 847 | 855 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for LlamaFactory lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T08:31:19Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T16:49:29Z._
