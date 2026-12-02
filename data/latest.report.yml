@@ -7,7 +7,7 @@ about:
   latestVersion: "v0.9.5"
   latestRelease: "v0.9.5"
   latestPrerelease: "v0.0.9"
-  collectedAt: 2026-12-01T16:49:17Z
+  collectedAt: 2026-12-02T22:54:26Z
 timeline:
   created: 2023-05-28
   lastCommit: 2026-12-01
@@ -15,13 +15,13 @@ timeline:
   lastRelease: 2026-05-30
   lastPrerelease: 2023-07-15
 popularity:
-  star: 76346
+  star: 76356
   watcher: 340
-  fork: 9427
+  fork: 9430
   release: 36
   contributor: 309
-  pullRequest: 1714
-  issue: 8064
+  pullRequest: 1719
+  issue: 8065
 language:
   Python: 2529179
   Dockerfile: 9756
@@ -29,63 +29,63 @@ language:
 totalBytes: 2539777
 recent:
   last30d:
-    since: 2026-11-01
+    since: 2026-11-02
     release: 0
     mergedPR: 23
-    openPR: 71
+    openPR: 75
     closedIssue: 3
     openIssue: 14
     commit: 27
   last60d:
-    since: 2026-10-02
+    since: 2026-10-03
     release: 0
     mergedPR: 30
-    openPR: 107
+    openPR: 112
     closedIssue: 4
-    openIssue: 24
+    openIssue: 25
     commit: 36
   last90d:
-    since: 2026-09-02
+    since: 2026-09-03
     release: 0
     mergedPR: 40
-    openPR: 135
+    openPR: 140
     closedIssue: 6
-    openIssue: 30
+    openIssue: 31
     commit: 44
   last180d:
-    since: 2026-06-04
+    since: 2026-06-05
     release: 0
-    mergedPR: 100
-    openPR: 205
+    mergedPR: 99
+    openPR: 210
     closedIssue: 20
-    openIssue: 67
+    openIssue: 68
     commit: 102
   last360d:
-    since: 2025-12-06
+    since: 2025-12-07
     release: 2
-    mergedPR: 289
-    openPR: 254
+    mergedPR: 288
+    openPR: 259
     closedIssue: 144
-    openIssue: 238
+    openIssue: 239
     commit: 282
   last720d:
-    since: 2024-12-11
+    since: 2024-12-12
     release: 4
-    mergedPR: 797
-    openPR: 257
-    closedIssue: 1758
+    mergedPR: 795
+    openPR: 262
+    closedIssue: 1751
     openIssue: 847
     commit: 855
 total:
   release: 36
   mergedPR: 1073
-  openPR: 257
+  openPR: 262
   closedIssue: 7040
-  openIssue: 1024
+  openIssue: 1025
   commit: 3143
 ---
 path: /home/runner/.x-repo/github.com/hiyouga/LlamaFactory
-collectedAt: 2026-12-01T16:49:20Z
+collectedAt: 2026-12-02T22:54:28Z
 loc:
   Python:
     code: 52741
