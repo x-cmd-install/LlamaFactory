@@ -37,22 +37,22 @@ Total: **106,200** lines of code across **479** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 76,731 · **Forks**: 9,497 · **Open issues**: 8,080 · **Contributors**: 311
+- **Stars**: 76,741 · **Forks**: 9,502 · **Open issues**: 8,081 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 1076 · **Open PRs**: 352 · **Closed issues**: 7039 · **Open issues**: 1041 · **Commits**: 3146
+- **Releases**: 36 · **Merged PRs**: 1076 · **Open PRs**: 356 · **Closed issues**: 7039 · **Open issues**: 1042 · **Commits**: 3146
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 3 | 118 | 0 | 17 | 3 |
-| last60d | 2026-10-29 | 0 | 27 | 187 | 3 | 31 | 33 |
-| 90d | 2026-09-29 | 0 | 36 | 223 | 4 | 43 | 39 |
-| last180d | 2026-07-01 | 0 | 85 | 283 | 13 | 71 | 85 |
-| 360d | 2026-01-02 | 1 | 243 | 348 | 118 | 219 | 228 |
-| last720d | 2025-01-07 | 4 | 766 | 352 | 1606 | 841 | 777 |
+| 30d | 2026-11-29 | 0 | 3 | 121 | 0 | 18 | 3 |
+| last60d | 2026-10-30 | 0 | 27 | 190 | 3 | 32 | 33 |
+| 90d | 2026-09-30 | 0 | 35 | 227 | 4 | 42 | 39 |
+| last180d | 2026-07-02 | 0 | 85 | 287 | 13 | 72 | 85 |
+| 360d | 2026-01-03 | 1 | 243 | 352 | 118 | 220 | 228 |
+| last720d | 2025-01-08 | 4 | 764 | 356 | 1597 | 842 | 771 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for LlamaFactory lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:12:34Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T06:59:38Z._
