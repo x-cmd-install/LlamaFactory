@@ -33,26 +33,26 @@ Total: **106,200** lines of code across **479** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.9.5` (2026-05-30)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-31
 
 ## Popularity
 
-- **Stars**: 76,749 · **Forks**: 9,513 · **Open issues**: 8,081 · **Contributors**: 311
+- **Stars**: 76,758 · **Forks**: 9,517 · **Open issues**: 8,082 · **Contributors**: 311
 
 ## Totals (cumulative)
 
-- **Releases**: 36 · **Merged PRs**: 1076 · **Open PRs**: 368 · **Closed issues**: 7039 · **Open issues**: 1042 · **Commits**: 3146
+- **Releases**: 36 · **Merged PRs**: 1077 · **Open PRs**: 377 · **Closed issues**: 7039 · **Open issues**: 1043 · **Commits**: 3147
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 3 | 133 | 0 | 18 | 3 |
-| last60d | 2026-10-31 | 0 | 27 | 200 | 3 | 32 | 33 |
-| 90d | 2026-10-01 | 0 | 35 | 233 | 4 | 42 | 39 |
-| last180d | 2026-07-03 | 0 | 83 | 299 | 13 | 72 | 85 |
-| 360d | 2026-01-04 | 1 | 238 | 364 | 116 | 219 | 228 |
-| last720d | 2025-01-09 | 4 | 762 | 368 | 1587 | 841 | 766 |
+| 30d | 2026-12-01 | 0 | 4 | 136 | 0 | 18 | 4 |
+| last60d | 2026-11-01 | 0 | 27 | 204 | 3 | 33 | 34 |
+| 90d | 2026-10-02 | 0 | 34 | 240 | 4 | 43 | 40 |
+| last180d | 2026-07-04 | 0 | 84 | 308 | 13 | 72 | 86 |
+| 360d | 2026-01-05 | 1 | 239 | 372 | 116 | 219 | 229 |
+| last720d | 2025-01-10 | 4 | 759 | 377 | 1580 | 842 | 763 |
 
 ## Improve this data
 
@@ -63,4 +63,4 @@ Install metadata for LlamaFactory lives in the [x-cmd/install](https://github.co
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:10:47Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:08:33Z._
